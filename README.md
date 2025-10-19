@@ -226,8 +226,7 @@ stage-0/
 ├── go.sum                           # Dependency checksums
 ├── .env.example                     # Example environment variables
 ├── .gitignore                       # Git ignore rules
-├── README.md                        # This file
-└── ARCHITECTURE.md                  # Architecture documentation
+└── README.md                        # This file
 ```
 
 The application follows a modular architecture with clear separation of concerns:
